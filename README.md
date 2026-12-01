@@ -16,8 +16,9 @@
 ### About Me
 
 -  B.Tech CSE (Data Science) Student  
--  Interested in **Web Development & Data Science**  
+-  Interested in **Web Development** & currently exploring **Data Science**  
 -  Currently learning **advanced frontend, backend & analytics**
+-  I make things which probably shouldn't exist
 -  Fun fact: Coding/syntax skills😓, debugging skills💪 (Just kidding! 😁)
 
 ---
